@@ -1,0 +1,30 @@
+[debug] [2026-02-27T18:53:17.400Z] ----------------------------------------------------------------------
+[debug] [2026-02-27T18:53:17.405Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\gangu\AppData\Roaming\npm\node_modules\firebase-tools\lib\bin\firebase.js login --no-localhost
+[debug] [2026-02-27T18:53:17.406Z] CLI Version:   15.8.0
+[debug] [2026-02-27T18:53:17.406Z] Platform:      win32
+[debug] [2026-02-27T18:53:17.406Z] Node Version:  v22.21.0
+[debug] [2026-02-27T18:53:17.407Z] Time:          Sat Feb 28 2026 00:23:17 GMT+0530 (India Standard Time)
+[debug] [2026-02-27T18:53:17.407Z] ----------------------------------------------------------------------
+[debug] 
+[info] i  The Firebase CLI’s MCP server feature can optionally make use of Gemini in Firebase. Learn more about Gemini in Firebase and how it uses your data: https://firebase.google.com/docs/gemini-in-firebase#how-gemini-in-firebase-uses-your-data 
+[info] 
+[info] i  Firebase optionally collects CLI and Emulator Suite usage and error reporting information to help improve our products. Data is collected in accordance with Google's privacy policy (https://policies.google.com/privacy) and is not used to identify you. 
+[info] 
+[info] i  To change your preferences at any time, run `firebase logout` and `firebase login` again. 
+[debug] [2026-02-27T18:54:51.574Z] >>> [apiv2][query] POST https://auth.firebase.tools/attest [none]
+[debug] [2026-02-27T18:54:51.575Z] >>> [apiv2][body] POST https://auth.firebase.tools/attest {"session_id":"aa088eed-3b24-479c-b530-0d532a30bb6d"}
+[debug] [2026-02-27T18:54:52.820Z] <<< [apiv2][status] POST https://auth.firebase.tools/attest 200
+[debug] [2026-02-27T18:54:52.820Z] <<< [apiv2][body] POST https://auth.firebase.tools/attest {"token":"PkPK_nNL8Jufywg4IA7LtCoCE5nWiDPI0WgF2A4VBWA"}
+[info] 
+[info] To sign in to the Firebase CLI:
+[info] 
+[info] 1. Take note of your session ID:
+[info] 
+[info]    AA088
+[info] 
+[info] 2. Visit the URL below on any device and follow the instructions to get your code:
+[info] 
+[info]    https://auth.firebase.tools/login?code_challenge=h3OpnZDEFumnUI95Zcr2cZtSkIqJogM9SbpBSlMaEJY&session=aa088eed-3b24-479c-b530-0d532a30bb6d&attest=PkPK_nNL8Jufywg4IA7LtCoCE5nWiDPI0WgF2A4VBWA
+[info] 
+[info] 3. Paste or enter the authorization code below once you have it:
+[info] 
